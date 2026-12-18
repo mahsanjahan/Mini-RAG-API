@@ -1,0 +1,9 @@
+fastapi
+uvicorn #سرور
+python-dotenv #خوندن .env
+httpx #ارسال درخاست به Groq
+pypdf #خواندن pdf
+sentence-transformers #تبدیل متن به بردار
+chromadb #ذخیره و جستجوی بردارها
+pydantic #اعتبارسنجی داده ها
+python-multipart #آپلود فایل 
